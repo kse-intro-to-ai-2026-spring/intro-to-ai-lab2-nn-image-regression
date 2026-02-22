@@ -1,0 +1,12 @@
+numpy
+matplotlib
+scikit-learn
+torch
+torchvision
+datasets
+Pillow
+pytest
+nbformat
+jupyter
+notebook
+ipywidgets
